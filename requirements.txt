@@ -1,0 +1,10 @@
+# Pinned to the grading image (docker/requirements-exam.txt + the pytorch base
+# image). predict.py and train.py must run under exactly these versions; the
+# graders do not install this file, so nothing outside it may be imported.
+torch==2.7.1
+torchvision==0.22.1
+numpy==2.1.2
+opencv-python-headless==4.11.0.86
+Pillow==11.1.0
+albumentations==2.0.8          # training only; predict.py does not import it
+tqdm==4.67.1

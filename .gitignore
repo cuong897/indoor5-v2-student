@@ -1,0 +1,15 @@
+# Dữ liệu, trọng số, log — 4,3 GB, không thuộc về git
+public/
+models/
+
+# runs/ nặng 2,3 GB nhưng chứa vài script phân tích cần giữ
+runs/**
+!runs/**/
+!runs/**/*.py
+
+__pycache__/
+*.pyc
+*.pth
+
+# Nhat ky phien lam viec - ghi chu ca nhan, khong thuoc ve repo du an
+HANDOVER_*.md
